@@ -16,7 +16,7 @@ dependencies = [
 ]
 
 [project.scripts]
-16-9 = "_16_9:main"
+16-9 = "classification_metrics:main"
 
 [tool.uv.build-backend]
 module-name = "_16_9"
