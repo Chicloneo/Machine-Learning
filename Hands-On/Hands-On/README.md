@@ -1,0 +1,1 @@
+En esta carpeta seguimos el libro _Hands-On Machine Learning with Scikit-Learn, Keras and TensorFlow_ de Aurélien Géron
